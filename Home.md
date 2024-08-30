@@ -1,6 +1,6 @@
 Welcome to the ardwloop wiki!
 
-![](https://raw.githubusercontent.com/llschall/llschall/main/overview.png)
+![](https://github.com/llschall/ardwloop/blob/main/ardwloop.png)
 
 # Overview
 
