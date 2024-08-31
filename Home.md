@@ -10,6 +10,7 @@ Welcome to the ardwloop wiki!
 
 ### ardw_loop()
 
+![](https://github.com/llschall/ardwloop/blob/main/media/diagram.png)
 
 ## Computer side API (Java)
 
