@@ -2,13 +2,13 @@ Welcome to the ardwloop wiki!
 
 # Overview
 
+![](https://github.com/llschall/ardwloop/blob/main/media/diagram.png)
+
 ## Arduino side API (C)
 
 ### ardw_setup()
 
 ### ardw_loop()
-
-![](https://github.com/llschall/ardwloop/blob/main/media/diagram.png)
 
 ## Computer side API (Java)
 
