@@ -1,7 +1,5 @@
 Welcome to the ardwloop wiki!
 
-![](https://github.com/llschall/ardwloop/blob/main/ardwloop.png)
-
 # Overview
 
 ## Arduino side API (C)
